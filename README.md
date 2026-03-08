@@ -1,22 +1,22 @@
-# 🧠 ApiExtraccionEstructurada
+# ApiExtraccionEstructurada
 
 API REST construida con **FastAPI** y **Groq (LLaMA 3.3 70B)** que extrae información estructurada de textos en lenguaje natural: entidades, acciones, resumen, confianza y preguntas aclaratorias.
 
 ---
 
-## 📋 Requisitos
+##  Requisitos
 
 - Python 3.10+
 - Una cuenta en [Groq Console](https://console.groq.com/) con una API Key
 
 ---
 
-## 🚀 Cómo ejecutar el proyecto
+##  Cómo ejecutar el proyecto
 
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/ApiExtraccionEstructurada.git
+git clone https://github.com/josuesanchez96/ApiExtraccionEstructurada.git
 cd ApiExtraccionEstructurada
 ```
 
@@ -54,7 +54,7 @@ GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ---
 
-## ▶️ Levantar la API
+##  Levantar la API
 
 ```bash
 .venv\Scripts\uvicorn main:app --reload
@@ -70,7 +70,7 @@ El servidor quedará disponible en:
 
 ---
 
-## 📡 Endpoint
+##  Endpoint
 
 ### `POST /extract`
 
@@ -96,7 +96,7 @@ Recibe un texto y un dominio, y devuelve información estructurada extraída por
 
 ---
 
-## 🧪 Ejemplos de uso
+##  Ejemplos de uso
 
 ### Ejemplo 1 — Dominio: universidad (texto completo)
 
@@ -202,7 +202,7 @@ Invoke-RestMethod -Uri "http://127.0.0.1:8000/extract" `
 
 ---
 
-## 🗂️ Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 ApiExtraccionEstructurada/
@@ -215,14 +215,14 @@ ApiExtraccionEstructurada/
 
 ---
 
-## 🔐 Seguridad
+##  Seguridad
 
 - El archivo `.env` está excluido de git mediante `.gitignore`.
 - **Nunca compartas ni subas tu `GROQ_API_KEY` a un repositorio público.**
 
 ---
 
-## 📄 Respuesta estructurada
+##  Respuesta estructurada
 
 | Campo | Tipo | Descripción |
 |-------|------|-------------|
@@ -237,7 +237,7 @@ ApiExtraccionEstructurada/
 
 ---
 
-## ⚠️ Códigos de error
+##  Códigos de error
 
 | Código | Causa |
 |--------|-------|
